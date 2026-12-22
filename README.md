@@ -4,7 +4,6 @@
 
 An end-to-end data analytics project analysing e-commerce sales performance, profitability, product categories, regional revenue and customer satisfaction using Python, PostgreSQL and Tableau.
 
-![Dashboard Preview](dashboard_preview.png)
 
 ## 1. Project Overview
 
