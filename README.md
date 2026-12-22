@@ -5,6 +5,8 @@
 An end-to-end data analytics project analysing e-commerce sales performance, profitability, product categories, regional revenue and customer satisfaction using Python, PostgreSQL and Tableau.
 
 
+![E-Commerce Sales Dashboard](dashboard_preview.png)
+
 ## 1. Project Overview
 
 The objective of this project is to analyse e-commerce business performance and develop an executive dashboard that helps decision-makers understand:
